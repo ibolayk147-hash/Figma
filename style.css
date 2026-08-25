@@ -1,0 +1,105 @@
+ul,ol {
+    list-style: none;
+
+}
+a {
+    text-decoration: none;
+
+}
+
+
+.box1 {
+    display: flex;
+    width: 100%;
+    
+
+}
+
+.box1 ul {
+    display: flex;
+    gap: 30px;
+    margin-left: 600px;
+}
+
+.box3 {
+    margin: 200px 413px 200px 415px;
+    border: 10px solid wheat;
+    border-radius: 15px;
+    padding: 30px 100px 10px 100px;
+}
+
+.some {
+    margin: 10px 11px 11px 100px;
+}
+
+.thing {
+    display: flex;
+    margin-bottom: 50px;
+
+}
+
+.text {
+    background-color: #F4F0EC;
+    width: 100%;
+height: 968px;
+}
+
+.text2 {
+    margin-bottom: 80px;
+padding-top: 70px;
+}
+
+
+.text1 {
+    display: flex;
+    gap: 40px;
+}
+
+.text3 {
+    width: 283.5484619140625px;
+height: 433px;
+border-radius: 40px;
+background-color: white;
+
+}
+.ox {
+     margin: 200px 350px 200px 350px;
+    
+}
+
+.ox3 {
+    background-color: black;
+    width: 160px;
+    height: 50px;
+    border-radius: 18px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    /* justify-content: center;
+    align-items: center; */
+    margin-left: 300px;
+    color: white;
+}
+.ox3 button {
+    background-color: black;
+    color: white;
+    padding-left: 40px;
+}
+/* label{
+    display: flex;
+    justify-content: space-between;
+} */
+input{
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+    width: 150px;
+}
+
+.pop1 {
+    padding-top: 30px;
+}
+
+.pop {
+    display: flex;
+    gap: 100px;
+}
